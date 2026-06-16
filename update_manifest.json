@@ -1,0 +1,13 @@
+{
+  "latest_version": "0.1.4",
+  "channel": "stable",
+  "published_at": "2026-06-16",
+  "download_url": "https://github.com/snugavia-lang/HongAn-Creator-Matrix-Toolkit-Updates/releases/download/v0.1.4/HongAnCreatorToolbox_0.1.4.exe",
+  "release_page_url": "https://github.com/snugavia-lang/HongAn-Creator-Matrix-Toolkit-Updates/releases/tag/v0.1.4",
+  "notes": [
+    "视频去重策略从 14 项扩展到 18 项，新增十字错位裂变、光流补偿插帧、亚像素微波形与 10-bit 色彩重映射。",
+    "新增开启 GPU 硬件加速选项，在检测到 NVENC 或 QSV 时自动启用兼容的硬件解码与编码。",
+    "保留原有标准去重与 A/B 混合模式，并让新特效无缝接入预览与批处理流水线。",
+    "本更新通道仅公开安装包与更新清单，不公开项目源码。"
+  ]
+}
