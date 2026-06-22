@@ -19,5 +19,5 @@ It intentionally does **not** contain the private application source code.
 
 ## Current release
 
-- Version: `0.1.4`
-- Package: `HongAnCreatorToolbox_0.1.4.exe`
+- Version: `0.1.5`
+- Package: `HongAnCreatorToolbox_0.1.5.exe`

@@ -1,13 +1,15 @@
 {
-  "latest_version": "0.1.4",
+  "latest_version": "0.1.5",
   "channel": "stable",
-  "published_at": "2026-06-16",
-  "download_url": "https://github.com/snugavia-lang/HongAn-Creator-Matrix-Toolkit-Updates/releases/download/v0.1.4/HongAnCreatorToolbox_0.1.4.exe",
-  "release_page_url": "https://github.com/snugavia-lang/HongAn-Creator-Matrix-Toolkit-Updates/releases/tag/v0.1.4",
+  "published_at": "2026-06-17",
+  "download_url": "https://github.com/snugavia-lang/HongAn-Creator-Matrix-Toolkit-Updates/releases/download/v0.1.5/HongAnCreatorToolbox_0.1.5.exe",
+  "release_page_url": "https://github.com/snugavia-lang/HongAn-Creator-Matrix-Toolkit-Updates/releases/tag/v0.1.5",
   "notes": [
-    "视频去重策略从 14 项扩展到 18 项，新增十字错位裂变、光流补偿插帧、亚像素微波形与 10-bit 色彩重映射。",
-    "新增开启 GPU 硬件加速选项，在检测到 NVENC 或 QSV 时自动启用兼容的硬件解码与编码。",
-    "保留原有标准去重与 A/B 混合模式，并让新特效无缝接入预览与批处理流水线。",
-    "本更新通道仅公开安装包与更新清单，不公开项目源码。"
+    "视频去重策略正式扩展到 18 项，新增十字错位裂变扩散、光流运动补偿插帧、亚像素级微幅行波与 10-bit 色彩空间重映射。",
+    "优化不同尺寸和分辨率下的窗口自适应，去重页预览区会随窗口宽度自动调整布局。",
+    "动态十字扩散已从固定硬线条改为羽化半透明扩散效果，强度调节会影响扩散速度、宽度和视觉存在感。",
+    "新增开启 GPU 硬件加速选项，在检测到 NVENC 或 QSV 时优先启用兼容的硬件解码与编码，并保留 CPU 回退方案。",
+    "保留原有标准去重与 A/B 混合模式，并让新增策略无缝接入预览、批处理与实时特征对比链路。",
+    "本次同时补齐版本资源、联调清单与发布材料，为后续正式上线与回滚提供标准闭环。"
   ]
 }
